@@ -1,0 +1,99 @@
+{
+ "Week": "2025-10-26",
+ "LastWeek": "",
+ "X": 0.6851961149399808,
+ "Programs": [
+  {
+   "Program": "cmd/asm",
+   "Version": "devel",
+   "GoVersion": "devel",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {},
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/cgo",
+   "Version": "devel",
+   "GoVersion": "devel",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {},
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/compile",
+   "Version": "devel",
+   "GoVersion": "devel",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "compile/flag:buildid": 53,
+    "compile/flag:c": 53,
+    "compile/flag:complete": 53,
+    "compile/flag:goversion": 53,
+    "compile/flag:importcfg": 53,
+    "compile/flag:installsuffix": 53,
+    "compile/flag:lang": 53,
+    "compile/flag:nolocalimports": 53,
+    "compile/flag:o": 53,
+    "compile/flag:p": 53,
+    "compile/flag:pack": 53,
+    "compile/flag:shared": 53,
+    "compile/flag:trimpath": 53,
+    "compile/invocations": 59
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/go",
+   "Version": "devel",
+   "GoVersion": "devel",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "go/build/flag/buildmode:pie": 6,
+    "go/build/flag:buildmode": 6,
+    "go/build/flag:ldflags": 6,
+    "go/build/flag:mod": 6,
+    "go/build/flag:modcacherw": 6,
+    "go/build/flag:o": 6,
+    "go/build/flag:tags": 4,
+    "go/build/flag:trimpath": 6,
+    "go/buildcache/hit": 2297,
+    "go/buildcache/miss": 59,
+    "go/goroot:usr-lib-go": 11,
+    "go/invocations": 11,
+    "go/mode:module": 11,
+    "go/platform/host/linux/major-version:6": 11,
+    "go/platform/host/linux/version:6-17": 11,
+    "go/platform/target/goamd64:v1": 11,
+    "go/platform/target/goarch:amd64": 11,
+    "go/platform/target/goos:linux": 11,
+    "go/subcommand:build": 6,
+    "go/subcommand:version": 5
+   },
+   "Stacks": {}
+  },
+  {
+   "Program": "cmd/link",
+   "Version": "devel",
+   "GoVersion": "devel",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "link/flag:X": 6,
+    "link/flag:buildid": 6,
+    "link/flag:buildmode": 6,
+    "link/flag:extld": 6,
+    "link/flag:importcfg": 6,
+    "link/flag:installsuffix": 6,
+    "link/flag:linkmode": 6,
+    "link/flag:o": 6,
+    "link/invocations": 12
+   },
+   "Stacks": {}
+  }
+ ],
+ "Config": "v0.0.0-0"
+}

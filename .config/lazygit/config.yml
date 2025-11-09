@@ -1,0 +1,21 @@
+disableStartupPopups: true
+git:
+  commit:
+    signOff: true
+  parseEmoji: true
+gui:
+  nerdFontsVersion: '3'
+  showBottomLine: false
+  showCommandLog: false
+  showListFooter: false
+  showRandomTip: false
+  theme:
+    activeBorderColor:
+    - magenta
+    - bold
+    inactiveBorderColor:
+    - black
+notARepository: skip
+promptToReturnFromSubprocess: false
+update:
+  method: never

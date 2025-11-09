@@ -1,0 +1,131 @@
+2025-09-27 16:07:00,303 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:07:00,303 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:07:00,303 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:07:00,303 - [INFO] -  loading config complete
+2025-09-27 16:17:01,106 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:17:01,107 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:17:01,107 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:17:01,107 - [INFO] -  loading config complete
+2025-09-27 16:17:01,297 - [INFO] -  init main window
+2025-09-27 16:18:34,635 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:18:34,635 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:18:34,635 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:18:34,635 - [INFO] -  loading config complete
+2025-09-27 16:21:20,054 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:21:20,054 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:21:20,054 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:21:20,054 - [INFO] -  loading config complete
+2025-09-27 16:22:11,616 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:22:11,616 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:22:11,616 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:22:11,616 - [INFO] -  loading config complete
+2025-09-27 16:22:11,880 - [INFO] -  init main window
+2025-09-27 16:22:11,931 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:22:11,938 - [INFO] -  init main window complete
+2025-09-27 16:22:11,976 - [INFO] -  load plugin items complete
+2025-09-27 16:22:11,977 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:22:12,536 - [INFO] -  Already latest version!
+2025-09-27 16:22:38,199 - [INFO] -  Close window
+2025-09-27 16:22:46,860 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:22:46,860 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:22:46,860 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:22:46,861 - [INFO] -  loading config complete
+2025-09-27 16:22:47,044 - [INFO] -  init main window
+2025-09-27 16:22:47,091 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:22:47,098 - [INFO] -  init main window complete
+2025-09-27 16:22:47,099 - [INFO] -  load plugin item Send Receive
+2025-09-27 16:22:47,110 - [INFO] -  load plugin item protocol
+2025-09-27 16:22:47,122 - [INFO] -  load plugin item terminal
+2025-09-27 16:22:47,132 - [INFO] -  load plugin item Graph
+2025-09-27 16:22:47,139 - [INFO] -  load plugin items complete
+2025-09-27 16:22:47,139 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:22:47,529 - [INFO] -  Already latest version!
+2025-09-27 16:25:28,570 - [INFO] -  Close window
+2025-09-27 16:30:17,043 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:30:17,043 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:30:17,043 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:30:17,043 - [INFO] -  loading config complete
+2025-09-27 16:30:17,232 - [INFO] -  init main window
+2025-09-27 16:30:17,279 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:30:17,287 - [INFO] -  init main window complete
+2025-09-27 16:30:17,287 - [INFO] -  load plugin item 收发
+2025-09-27 16:30:17,298 - [INFO] -  load plugin item 协议
+2025-09-27 16:30:17,311 - [INFO] -  load plugin item 终端
+2025-09-27 16:30:17,321 - [INFO] -  load plugin item 图表
+2025-09-27 16:30:17,328 - [INFO] -  load plugin items complete
+2025-09-27 16:30:17,329 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:30:17,768 - [INFO] -  Already latest version!
+2025-09-27 16:31:11,953 - [INFO] -  Close window
+2025-09-27 16:31:14,384 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:31:14,384 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:31:14,384 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:31:14,384 - [INFO] -  loading config complete
+2025-09-27 16:31:14,568 - [INFO] -  init main window
+2025-09-27 16:31:14,615 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:31:14,622 - [INFO] -  init main window complete
+2025-09-27 16:31:14,622 - [INFO] -  load plugin item 收发
+2025-09-27 16:31:14,633 - [INFO] -  load plugin item 协议
+2025-09-27 16:31:14,646 - [INFO] -  load plugin item 终端
+2025-09-27 16:31:14,656 - [INFO] -  load plugin item 图表
+2025-09-27 16:31:14,663 - [INFO] -  load plugin items complete
+2025-09-27 16:31:14,664 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:31:15,043 - [INFO] -  Already latest version!
+2025-09-27 16:32:03,984 - [INFO] -  Close window
+2025-09-27 16:33:28,372 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:33:28,373 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:33:28,373 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:33:28,373 - [INFO] -  loading config complete
+2025-09-27 16:33:28,560 - [INFO] -  init main window
+2025-09-27 16:33:28,607 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:33:28,615 - [INFO] -  init main window complete
+2025-09-27 16:33:28,615 - [INFO] -  load plugin item 收发
+2025-09-27 16:33:28,626 - [INFO] -  load plugin item 协议
+2025-09-27 16:33:28,639 - [INFO] -  load plugin item 终端
+2025-09-27 16:33:28,650 - [INFO] -  load plugin item 图表
+2025-09-27 16:33:28,656 - [INFO] -  load plugin items complete
+2025-09-27 16:33:28,657 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:33:29,318 - [INFO] -  Already latest version!
+2025-09-27 16:33:47,926 - [INFO] -  Close window
+2025-09-27 16:39:46,601 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:39:46,601 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:39:46,601 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:39:46,601 - [INFO] -  loading config complete
+2025-09-27 16:39:46,783 - [INFO] -  init main window
+2025-09-27 16:39:46,830 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:39:46,837 - [INFO] -  init main window complete
+2025-09-27 16:39:46,838 - [INFO] -  load plugin item 收发
+2025-09-27 16:39:46,849 - [INFO] -  load plugin item 协议
+2025-09-27 16:39:46,861 - [INFO] -  load plugin item 终端
+2025-09-27 16:39:46,871 - [INFO] -  load plugin item 图表
+2025-09-27 16:39:46,879 - [INFO] -  load plugin items complete
+2025-09-27 16:39:46,880 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:39:47,408 - [INFO] -  Already latest version!
+2025-09-27 16:39:54,546 - [INFO] -  Close window
+2025-09-27 16:43:38,233 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:43:38,233 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:43:38,233 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:43:38,234 - [INFO] -  loading config complete
+2025-09-27 16:43:38,623 - [INFO] -  init main window
+2025-09-27 16:43:38,689 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:43:38,702 - [INFO] -  init main window complete
+2025-09-27 16:43:38,702 - [INFO] -  load plugin item 收发
+2025-09-27 16:43:38,725 - [INFO] -  load plugin item 协议
+2025-09-27 16:43:38,738 - [INFO] -  load plugin item 终端
+2025-09-27 16:43:38,749 - [INFO] -  load plugin item 图表
+2025-09-27 16:43:38,758 - [INFO] -  load plugin items complete
+2025-09-27 16:43:38,758 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:43:39,248 - [INFO] -  Already latest version!
+2025-09-27 16:44:43,653 - [INFO] -  Config path: /home/pkj/.config/comtool/config.json
+2025-09-27 16:44:43,653 - [INFO] -  Log path: /home/pkj/.config/comtool/run.log
+2025-09-27 16:44:43,654 - [INFO] -  loading config from /home/pkj/.config/comtool/config.json
+2025-09-27 16:44:43,654 - [INFO] -  loading config complete
+2025-09-27 16:44:43,845 - [INFO] -  init main window
+2025-09-27 16:44:43,890 - [INFO] -  icon path: /home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool/assets/logo.png
+2025-09-27 16:44:43,898 - [INFO] -  init main window complete
+2025-09-27 16:44:43,898 - [INFO] -  load plugin item 收发
+2025-09-27 16:44:43,910 - [INFO] -  load plugin item 协议
+2025-09-27 16:44:43,923 - [INFO] -  load plugin item 终端
+2025-09-27 16:44:43,933 - [INFO] -  load plugin item 图表
+2025-09-27 16:44:43,940 - [INFO] -  load plugin items complete
+2025-09-27 16:44:43,941 - [INFO] -  data path:/home/pkj/.pyenv/versions/3.12.11/lib/python3.12/site-packages/COMTool
+2025-09-27 16:44:44,342 - [INFO] -  Already latest version!

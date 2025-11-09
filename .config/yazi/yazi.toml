@@ -1,0 +1,15 @@
+[mgr]
+layout = [1, 4, 3]
+linemode = "none"
+show_hidden = false
+show_symlink = true
+sort_by = "alphabetical"
+sort_dir_first = true
+sort_reverse = false
+sort_sensitive = true
+
+[preview]
+cache_dir = "~/.local/cache"
+max_height = 900
+max_width = 600
+tab_size = 2
